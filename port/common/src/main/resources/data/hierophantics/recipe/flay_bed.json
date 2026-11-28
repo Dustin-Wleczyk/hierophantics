@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "hexcasting:slate",
+    "I": "hexcasting:impetus/empty",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "   ",
+    "SSI",
+    "PPP"
+  ],
+  "result": {
+    "id": "hierophantics:flay_bed"
+  }
+}

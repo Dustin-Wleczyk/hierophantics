@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "robotgiggle.hierophantics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["GuideVisibilityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

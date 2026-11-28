@@ -1,0 +1,54 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hierophantics:flay_bed"
+  },
+  "id": "hexcasting:items/hierophantics_imbuement_bed",
+  "name": "hierophantics.page.imbuement_bed.title.0",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hierophantics.items.imbuement_bed.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "hierophantics:flay_bed",
+      "text": "guide.hierophantics.items.imbuement_bed.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hierophantics.items.imbuement_bed.2.text",
+      "title": "guide.hierophantics.items.imbuement_bed.2.title",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 12,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

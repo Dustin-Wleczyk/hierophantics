@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "robotgiggle.hierophantics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "OpBrainsweepMixin",
+    "BrainsweepSpellMixin",
+    "LivingEntityAttackMixin",
+    "BlockBreakMixin",
+    "ServerPlayerDropMixin",
+    "HallucinationOvercastMixin"
+  ],
+  "client": [
+    "client.HallucinationHudMixin",
+    "client.HallucinationContainerMixin",
+    "client.HallucinationHandsMixin",
+    "client.HallucinationDroppedItemMixin",
+    "client.HallucinationItemFrameMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:target"
+  },
+  "id": "hexcasting:patterns/hierophantics_triggers",
+  "name": "hierophantics.page.triggers.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hierophantics.patterns.triggers.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hierophantics.patterns.triggers.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_damage_trigger",
+      "input": "",
+      "op_id": "hierophantics:make_damage_trigger",
+      "output": "guide.hierophantics.patterns.triggers.2.output",
+      "text": "guide.hierophantics.patterns.triggers.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_damage_type_trigger",
+      "input": "",
+      "op_id": "hierophantics:make_damage_type_trigger",
+      "output": "guide.hierophantics.patterns.triggers.3.output",
+      "text": "guide.hierophantics.patterns.triggers.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_health_trigger",
+      "input": "guide.hierophantics.patterns.triggers.4.input",
+      "op_id": "hierophantics:make_health_trigger",
+      "output": "guide.hierophantics.patterns.triggers.4.output",
+      "text": "guide.hierophantics.patterns.triggers.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_breath_trigger",
+      "input": "guide.hierophantics.patterns.triggers.5.input",
+      "op_id": "hierophantics:make_breath_trigger",
+      "output": "guide.hierophantics.patterns.triggers.5.output",
+      "text": "guide.hierophantics.patterns.triggers.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_hunger_trigger",
+      "input": "guide.hierophantics.patterns.triggers.6.input",
+      "op_id": "hierophantics:make_hunger_trigger",
+      "output": "guide.hierophantics.patterns.triggers.6.output",
+      "text": "guide.hierophantics.patterns.triggers.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_velocity_trigger",
+      "input": "guide.hierophantics.patterns.triggers.7.input",
+      "op_id": "hierophantics:make_velocity_trigger",
+      "output": "guide.hierophantics.patterns.triggers.7.output",
+      "text": "guide.hierophantics.patterns.triggers.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_fall_trigger",
+      "input": "guide.hierophantics.patterns.triggers.8.input",
+      "op_id": "hierophantics:make_fall_trigger",
+      "output": "guide.hierophantics.patterns.triggers.8.output",
+      "text": "guide.hierophantics.patterns.triggers.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_drop_trigger",
+      "input": "",
+      "op_id": "hierophantics:make_drop_trigger",
+      "output": "guide.hierophantics.patterns.triggers.9.output",
+      "text": "guide.hierophantics.patterns.triggers.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_attack_trigger",
+      "input": "",
+      "op_id": "hierophantics:make_attack_trigger",
+      "output": "guide.hierophantics.patterns.triggers.10.output",
+      "text": "guide.hierophantics.patterns.triggers.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_break_trigger",
+      "input": "",
+      "op_id": "hierophantics:make_break_trigger",
+      "output": "guide.hierophantics.patterns.triggers.11.output",
+      "text": "guide.hierophantics.patterns.triggers.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_jump_trigger",
+      "input": "",
+      "op_id": "hierophantics:make_jump_trigger",
+      "output": "guide.hierophantics.patterns.triggers.12.output",
+      "text": "guide.hierophantics.patterns.triggers.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:make_teleport_trigger",
+      "input": "",
+      "op_id": "hierophantics:make_teleport_trigger",
+      "output": "guide.hierophantics.patterns.triggers.13.output",
+      "text": "guide.hierophantics.patterns.triggers.13.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:invert_trigger",
+      "input": "guide.hierophantics.patterns.triggers.14.input",
+      "op_id": "hierophantics:invert_trigger",
+      "output": "guide.hierophantics.patterns.triggers.14.output",
+      "text": "guide.hierophantics.patterns.triggers.14.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 35,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

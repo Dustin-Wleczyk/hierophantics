@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/Robotgiggle/hierophantics.git",
+  "pinned_revision": "120756cfe9f94669c5f920229d0934129fd4bfb3",
+  "original_notice_files": {
+    "LICENSE": "bda949c89d60d7fd7b72551c47e735cdc4c2bb6d20e7c83378a854fb6d4ae56f"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hierophantics-1.4.0+26.3.1.dev.sha256-69be39a77a14.jar",
+  "reference_rc3_sha256": "69be39a77a14af2943deb581460fa6867d2098082cd24d11472453ea7ee6a346",
+  "upstream_author_attribution": "Robotgiggle (2025)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

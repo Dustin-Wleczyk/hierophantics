@@ -1,0 +1,146 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:experience_bottle"
+  },
+  "id": "hexcasting:patterns/hierophantics_mind_handling",
+  "name": "hierophantics.page.mind_handling.title.0",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hierophantics.patterns.mind_handling.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hierophantics.patterns.mind_handling.1.text",
+      "title": "guide.hierophantics.patterns.mind_handling.1.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:get_minds",
+      "input": "",
+      "op_id": "hierophantics:get_minds",
+      "output": "guide.hierophantics.patterns.mind_handling.2.output",
+      "text": "guide.hierophantics.patterns.mind_handling.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:reenable_minds",
+      "input": "",
+      "op_id": "hierophantics:reenable_minds",
+      "output": "",
+      "text": "guide.hierophantics.patterns.mind_handling.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:set_mind_hex",
+      "input": "guide.hierophantics.patterns.mind_handling.4.input",
+      "op_id": "hierophantics:set_mind_hex",
+      "output": "",
+      "text": "guide.hierophantics.patterns.mind_handling.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:get_mind_hex",
+      "input": "guide.hierophantics.patterns.mind_handling.5.input",
+      "op_id": "hierophantics:get_mind_hex",
+      "output": "guide.hierophantics.patterns.mind_handling.5.output",
+      "text": "guide.hierophantics.patterns.mind_handling.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:set_mind_trigger",
+      "input": "guide.hierophantics.patterns.mind_handling.6.input",
+      "op_id": "hierophantics:set_mind_trigger",
+      "output": "",
+      "text": "guide.hierophantics.patterns.mind_handling.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:get_mind_trigger",
+      "input": "guide.hierophantics.patterns.mind_handling.7.input",
+      "op_id": "hierophantics:get_mind_trigger",
+      "output": "guide.hierophantics.patterns.mind_handling.7.output",
+      "text": "guide.hierophantics.patterns.mind_handling.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:mute_mind",
+      "input": "guide.hierophantics.patterns.mind_handling.8.input",
+      "op_id": "hierophantics:mute_mind",
+      "output": "",
+      "text": "guide.hierophantics.patterns.mind_handling.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:free_mind",
+      "input": "guide.hierophantics.patterns.mind_handling.9.input",
+      "op_id": "hierophantics:free_mind",
+      "output": "",
+      "text": "guide.hierophantics.patterns.mind_handling.9.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 35,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

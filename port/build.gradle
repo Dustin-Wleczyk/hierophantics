@@ -1,0 +1,33 @@
+plugins { id 'hex.acceptance' }
+version = '1.4.0+26.3.1'
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/kotlin'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    compilerOptions.moduleName = 'hierophantics'
+    source(sourceSets.main.java)
+    def commonKotlin = project('common').tasks.named('compileKotlin')
+    compilerOptions.freeCompilerArgs.add(commonKotlin.flatMap { it.destinationDirectory }.map {
+        "-Xfriend-paths=${it.asFile.absolutePath}"
+    })
+}
+dependencies {
+    compileOnly project('common')
+}
+neoForge.mods.named('hierophantics') { sourceSet commonSources }
+neoForge.accessTransformers = files('neoforge/src/main/resources/META-INF/accesstransformer.cfg')
+tasks.named('jar', Jar) {
+    from(commonSources.output.classesDirs) {
+        // Common declares only classes. Keep the existing package map.
+        exclude 'META-INF/hierophantics.kotlin_module'
+    }
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}

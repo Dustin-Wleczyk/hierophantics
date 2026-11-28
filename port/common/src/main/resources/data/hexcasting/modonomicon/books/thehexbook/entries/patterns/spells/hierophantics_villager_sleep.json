@@ -1,0 +1,55 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:yellow_bed"
+  },
+  "id": "hexcasting:patterns/spells/hierophantics_villager_sleep",
+  "name": "hierophantics.page.villager_sleep.title.0",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hierophantics.patterns.spells.villager_sleep.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hierophantics:villager_sleep",
+      "input": "guide.hierophantics.patterns.spells.villager_sleep.1.input",
+      "op_id": "hierophantics:villager_sleep",
+      "output": "",
+      "text": "guide.hierophantics.patterns.spells.villager_sleep.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hierophantics:aab_embed_mind",
+        "flag": "hierophantics:player_sleep_spell",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hierophantics.patterns.spells.villager_sleep.2.text",
+      "title": "guide.hierophantics.patterns.spells.villager_sleep.2.title",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 8,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}
