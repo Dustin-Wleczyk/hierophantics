@@ -9,6 +9,7 @@
     "neoforge": "26.3.0.98",
     "java": 25
   },
+  "neoforge_compatibility": "[26.3.0.98,26.3.0.102]",
   "reference_rc3_jar": "hierophantics-1.4.0+26.3.1.dev.sha256-69be39a77a14.jar",
   "reference_rc3_sha256": "69be39a77a14af2943deb581460fa6867d2098082cd24d11472453ea7ee6a346",
   "upstream_author_attribution": "Robotgiggle (2025)",

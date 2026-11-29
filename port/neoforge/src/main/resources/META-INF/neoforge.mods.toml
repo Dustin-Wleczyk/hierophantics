@@ -12,7 +12,7 @@ description="Immersion of minds via the Hierophantics Imbuement Bed."
 [[dependencies.hierophantics]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 
