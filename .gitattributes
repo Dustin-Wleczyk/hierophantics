@@ -1,2 +1,1 @@
-# avoid spurious diffs since datagen creates LF files
-generated/** text=auto eol=lf
+* -text -filter -ident -working-tree-encoding
